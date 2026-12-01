@@ -231,5 +231,41 @@
     },
     "explainer": "The BOOST-6 Wheel replaces your current strategy with a shape, which is what most strategies were anyway. Plot every initiative on Main character energy against Gut feeling. Anything in the bottom left (\"Meetings\") gets a steering committee. Anything in the top right (\"Unstoppable\") gets a keynote. There are 6 stages and 5 letters. The other 1 are proprietary. Teams that adopt it report feeling aligned, which is the main deliverable.",
     "footnote": "Licensed for internal use and LinkedIn carousels."
+  },
+  {
+    "week": "2026-W49",
+    "date": "2026-12-01",
+    "name": "The Three-Vibe Funnel",
+    "slug": "three-vibe-funnel",
+    "kind": "count",
+    "steps": [
+      {
+        "word": "Re-align"
+      },
+      {
+        "word": "Ideate"
+      },
+      {
+        "word": "Celebrate early"
+      },
+      {
+        "word": "Socialize"
+      },
+      {
+        "word": "Thought-lead"
+      }
+    ],
+    "axes": {
+      "x": "Optionality",
+      "y": "Narrative"
+    },
+    "quadrants": {
+      "tl": "Big talk",
+      "tr": "Unstoppable",
+      "bl": "Meetings",
+      "br": "Spinning plates"
+    },
+    "explainer": "The Three-Vibe Funnel came out of a whiteboard session that ran three hours long and produced one diagram. This is the diagram. Map your roadmap onto Optionality and Narrative, the two dimensions our research found to matter most. Anything in the bottom left (\"Meetings\") gets a steering committee. Anything in the top right (\"Unstoppable\") gets a keynote. It works best on a slide, and is untested off one.",
+    "footnote": "Certification available at a later, more expensive date."
   }
 ]

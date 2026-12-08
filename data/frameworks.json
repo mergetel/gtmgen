@@ -267,5 +267,42 @@
     },
     "explainer": "The Three-Vibe Funnel came out of a whiteboard session that ran three hours long and produced one diagram. This is the diagram. Map your roadmap onto Optionality and Narrative, the two dimensions our research found to matter most. Anything in the bottom left (\"Meetings\") gets a steering committee. Anything in the top right (\"Unstoppable\") gets a keynote. It works best on a slide, and is untested off one.",
     "footnote": "Certification available at a later, more expensive date."
+  },
+  {
+    "week": "2026-W50",
+    "date": "2026-12-08",
+    "name": "The GRIT-8 Hourglass",
+    "slug": "grit-8-hourglass",
+    "kind": "acronym",
+    "steps": [
+      {
+        "letter": "G",
+        "word": "Go-wide"
+      },
+      {
+        "letter": "R",
+        "word": "Reframe"
+      },
+      {
+        "letter": "I",
+        "word": "Inflect"
+      },
+      {
+        "letter": "T",
+        "word": "Traction"
+      }
+    ],
+    "axes": {
+      "x": "Alignment",
+      "y": "Bandwidth"
+    },
+    "quadrants": {
+      "tl": "All vision",
+      "tr": "Keynote material",
+      "bl": "Status quo",
+      "br": "All motion"
+    },
+    "explainer": "The GRIT-8 Hourglass came out of a whiteboard session that ran three hours long and produced one diagram. This is the diagram. Plot every initiative on Alignment against Bandwidth. Anything in the bottom left (\"Status quo\") gets a steering committee. Anything in the top right (\"Keynote material\") gets a keynote. There are 8 stages and 4 letters. The other 4 are proprietary. Run it quarterly, or whenever the board asks what the strategy is.",
+    "footnote": "Certification available at a later, more expensive date."
   }
 ]

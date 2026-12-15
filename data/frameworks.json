@@ -304,5 +304,41 @@
     },
     "explainer": "The GRIT-8 Hourglass came out of a whiteboard session that ran three hours long and produced one diagram. This is the diagram. Plot every initiative on Alignment against Bandwidth. Anything in the bottom left (\"Status quo\") gets a steering committee. Anything in the top right (\"Keynote material\") gets a keynote. There are 8 stages and 4 letters. The other 4 are proprietary. Run it quarterly, or whenever the board asks what the strategy is.",
     "footnote": "Certification available at a later, more expensive date."
+  },
+  {
+    "week": "2026-W51",
+    "date": "2026-12-15",
+    "name": "The Recursive Matrix",
+    "slug": "recursive-matrix",
+    "kind": "adjective",
+    "steps": [
+      {
+        "word": "Pivot"
+      },
+      {
+        "word": "Align"
+      },
+      {
+        "word": "Scale"
+      },
+      {
+        "word": "Ideate"
+      },
+      {
+        "word": "Thought-lead"
+      }
+    ],
+    "axes": {
+      "x": "Momentum",
+      "y": "Leverage"
+    },
+    "quadrants": {
+      "tl": "Slideware",
+      "tr": "Category of one",
+      "bl": "Fax machines",
+      "br": "Busy, somehow"
+    },
+    "explainer": "The Recursive Matrix replaces your current strategy with a shape, which is what most strategies were anyway. Score each initiative from one to ten on Momentum, then on Leverage, then round both up. Nothing ever lands in \"Busy, somehow\" on purpose. If it does, move the dot. The loop never closes, which is the point.",
+    "footnote": "Certification available at a later, more expensive date."
   }
 ]

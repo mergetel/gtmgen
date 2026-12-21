@@ -340,5 +340,42 @@
     },
     "explainer": "The Recursive Matrix replaces your current strategy with a shape, which is what most strategies were anyway. Score each initiative from one to ten on Momentum, then on Leverage, then round both up. Nothing ever lands in \"Busy, somehow\" on purpose. If it does, move the dot. The loop never closes, which is the point.",
     "footnote": "Certification available at a later, more expensive date."
+  },
+  {
+    "week": "2026-W52",
+    "date": "2026-12-21",
+    "name": "The NOVA-5 Flywheel",
+    "slug": "nova-5-flywheel",
+    "kind": "acronym",
+    "steps": [
+      {
+        "letter": "N",
+        "word": "Narrative"
+      },
+      {
+        "letter": "O",
+        "word": "Own it"
+      },
+      {
+        "letter": "V",
+        "word": "Validate"
+      },
+      {
+        "letter": "A",
+        "word": "Activate"
+      }
+    ],
+    "axes": {
+      "x": "Bandwidth",
+      "y": "Mindshare"
+    },
+    "quadrants": {
+      "tl": "Dreamers",
+      "tr": "Inevitable",
+      "bl": "Busywork",
+      "br": "Headless chickens"
+    },
+    "explainer": "The NOVA-5 Flywheel gives leadership a single picture to point at when someone asks what the plan is. Plot every initiative on Bandwidth against Mindshare. Anything in the bottom left (\"Busywork\") gets a steering committee. Anything in the top right (\"Inevitable\") gets a keynote. There are 5 stages and 4 letters. The other 1 are proprietary. The loop never closes, which is the point.",
+    "footnote": "Patent pending. It is not pending."
   }
 ]

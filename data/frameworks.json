@@ -377,5 +377,46 @@
     },
     "explainer": "The NOVA-5 Flywheel gives leadership a single picture to point at when someone asks what the plan is. Plot every initiative on Bandwidth against Mindshare. Anything in the bottom left (\"Busywork\") gets a steering committee. Anything in the top right (\"Inevitable\") gets a keynote. There are 5 stages and 4 letters. The other 1 are proprietary. The loop never closes, which is the point.",
     "footnote": "Patent pending. It is not pending."
+  },
+  {
+    "week": "2026-W53",
+    "date": "2026-12-29",
+    "name": "The SURGE-9 Cycle",
+    "slug": "surge-9-cycle",
+    "kind": "acronym",
+    "steps": [
+      {
+        "letter": "S",
+        "word": "Socialize"
+      },
+      {
+        "letter": "U",
+        "word": "Upsell"
+      },
+      {
+        "letter": "R",
+        "word": "Rally"
+      },
+      {
+        "letter": "G",
+        "word": "Growth"
+      },
+      {
+        "letter": "E",
+        "word": "Escalate"
+      }
+    ],
+    "axes": {
+      "x": "Bandwidth",
+      "y": "Main character energy"
+    },
+    "quadrants": {
+      "tl": "Philosophers",
+      "tr": "Market makers",
+      "bl": "Committees",
+      "br": "Interns"
+    },
+    "explainer": "The SURGE-9 Cycle is a 9-stage operating model for teams who have outgrown linear thinking but haven't committed to circles. Map your roadmap onto Bandwidth and Main character energy, the two dimensions our research found to matter most. Anything in the bottom left (\"Committees\") gets a steering committee. Anything in the top right (\"Market makers\") gets a keynote. There are 9 stages and 5 letters. The other 4 are proprietary. Run it quarterly, or whenever the board asks what the strategy is.",
+    "footnote": "Licensed for internal use and LinkedIn carousels."
   }
 ]
